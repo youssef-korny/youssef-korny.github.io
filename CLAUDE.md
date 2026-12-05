@@ -16,7 +16,8 @@ It is a local copy, not a `remote_theme`, so the files here fully control the de
 | Page structure (header, links, footer) | `_layouts/homepage.html` |
 | Colors (light + dark mode) | `_sass/minimal-light-variables.scss` |
 | Main styles / publication styles | `_sass/minimal-light.scss`, `_sass/minimal-light-publications.scss` |
-| Images (avatar.jpg, favicons, paper teasers) | `assets/img/` |
+| Images (avatar.jpg, paper teasers) | `assets/img/` |
+| Favicon: "YK" in light indigo `#91a7ff` on a `#18181b` circle, Georgia font | `favicon.ico`, `assets/img/favicon-32.png`, `favicon-192.png`, `apple-touch-icon.png` (full square, no transparency) |
 | CV PDF (replace this file to update the CV button) | `assets/files/Youssef_Korny_CV.pdf` |
 
 ## Conventions
