@@ -4,6 +4,11 @@
 // Base
 // ---------------------------------------------------------------------------
 
+body {
+  background-color: $color-bg;
+  color: $color-text;
+}
+
 @include dark {
   body {
     background-color: $dark-bg;
@@ -37,7 +42,7 @@ h3, h4, h5, h6 {
 
 @include dark {
   h1, h2, h3, h4, h5, h6 {
-    color: $dark-accent;
+    color: $dark-heading;
   }
 }
 
@@ -68,6 +73,10 @@ a {
 @include dark {
   a {
     color: $dark-accent;
+
+    &:hover {
+      color: $dark-accent-hover;
+    }
   }
 }
 
@@ -93,6 +102,10 @@ hr {
   background: $color-border;
   height: 1px;
   margin: 0 0 20px;
+
+  @include dark {
+    background: $dark-border;
+  }
 }
 
 blockquote {
@@ -104,16 +117,25 @@ blockquote {
 
 code, pre {
   font-family: Monaco, Bitstream Vera Sans Mono, Lucida Console, Terminal, Consolas, Liberation Mono, DejaVu Sans Mono, Courier New, monospace;
-  color: #333;
+  color: $color-strong;
+
+  @include dark {
+    color: $dark-text;
+  }
 }
 
 pre {
   max-width: 500px;
   padding: 8px 15px;
-  background: #f8f8f8;
+  background: $color-code-bg;
   border-radius: 5px;
   border: 1px solid $color-border;
   overflow-x: auto;
+
+  @include dark {
+    background: $dark-code-bg;
+    border-color: $dark-border;
+  }
 }
 
 table {
@@ -125,6 +147,10 @@ th, td {
   text-align: left;
   padding: 5px 10px;
   border-bottom: 1px solid $color-border;
+
+  @include dark {
+    border-bottom-color: $dark-border;
+  }
 }
 
 th, dt {
@@ -175,6 +201,76 @@ darkonly {
 
   @include dark {
     visibility: visible;
+  }
+}
+
+// "Open to internships" badge under the name in the header
+.open-to {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 4px 12px;
+  border: 1px solid rgba($color-link, 0.35);
+  border-radius: 999px;
+  background: rgba($color-link, 0.07);
+  font-size: 13px;
+  color: $color-link;
+
+  &:hover {
+    background: rgba($color-link, 0.14);
+  }
+
+  @include dark {
+    border-color: rgba($dark-accent, 0.4);
+    background: rgba($dark-accent, 0.1);
+    color: $dark-accent;
+
+    &:hover {
+      background: rgba($dark-accent, 0.18);
+    }
+  }
+}
+
+.open-to-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin: 0 7px 1px 0;
+  border-radius: 50%;
+  background: #2f9e44;
+}
+
+// Highlighted note box in the page content, e.g. the internship note
+.callout {
+  margin: 0 0 20px;
+  padding: 12px 16px;
+  border-left: 3px solid $color-link;
+  background: rgba($color-link, 0.06);
+
+  p {
+    margin: 0;
+  }
+
+  @include dark {
+    border-left-color: $dark-accent;
+    background: rgba($dark-accent, 0.08);
+  }
+}
+
+// Dates shown on the right of Experience / Education / Awards entries
+.when {
+  float: right;
+  margin-left: 12px;
+  font-size: 0.9em;
+  color: $color-muted;
+
+  @include dark {
+    color: $dark-text;
+  }
+
+  @media #{$phone} {
+    float: none;
+    display: block;
+    margin-left: 0;
   }
 }
 
@@ -311,7 +407,7 @@ footer {
     margin: 0 5px 0 0;
 
     @include dark {
-      color: #3eb7f0 !important;
+      color: $dark-accent !important;
     }
 
     &:last-child {
@@ -319,13 +415,11 @@ footer {
     }
 
     &:hover {
-      background-color: white;
-      color: black !important;
+      color: $color-link !important;
       transform: scale(1.2);
 
       @include dark {
-        background-color: $dark-bg;
-        color: white !important;
+        color: $dark-accent-hover !important;
       }
     }
   }
@@ -526,6 +620,10 @@ header ul {
   section {
     border-top: 1px solid $color-border;
     padding: 20px 0;
+
+    @include dark {
+      border-top-color: $dark-border;
+    }
     margin: 0 0 20px;
   }
 

@@ -1,21 +1,18 @@
 main:
 
-  - title: Continual Learning for Abdominal Multi-Organ and Tumor Segmentation
-    authors: Yixiao Zhang, Xinyi Li, Huimiao Chen, Alan Yuille, <strong>Yaoyao Liu*</strong>, Zongwei Zhou* (*Corresponding authors)
-    conference_short: MICCAI
-    conference: International Conference on Medical Image Computing and Computer-Assisted Intervention <strong>(MICCAI)</strong>, 2023.
-    pdf: https://arxiv.org/pdf/2306.00988.pdf
-    code: https://github.com/MrGiovanni/ContinualLearning
-    bibtex: https://bib.yliu.me/MICCAI23.txt
-    image: ./assets/img/teaser_example_2.webp
-    notes: Early Accept
+  - title: "GeoPriorPC: Nadir-view to 3D Point Cloud Reconstruction for Buildings via Two-Stage Diffusion Priors"
+    authors: <strong>Youssef Korny</strong>, Sunghwan Yoo, Daniel Panangian, Ksenia Bittner, Andreas Wichmann, Gunho Sohn
+    conference_short: CVPRW
+    conference: IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops <strong>(CVPRW)</strong>, USM3D, 2026.
+    pdf: https://openaccess.thecvf.com/content/CVPR2026W/USM3D/papers/Korny_GeoPriorPC_Nadir-view_to_3D_Point_Cloud_Reconstruction_for_buildings_via_CVPRW_2026_paper.pdf
+    code: https://github.com/youssef-korny/GeoPriorPC
+    image: ./assets/img/teasers/geopriorpc.jpg
+    others: <a href="https://openaccess.thecvf.com/content/CVPR2026W/USM3D/html/Korny_GeoPriorPC_Nadir-view_to_3D_Point_Cloud_Reconstruction_for_buildings_via_CVPRW_2026_paper.html" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener">CVF</a>
 
-  - title: "Mnemonics Training: Multi-Class Incremental Learning without Forgetting"
-    authors: <strong>Yaoyao Liu</strong>, Yuting Su, An-An Liu, Bernt Schiele, Qianru Sun
-    conference_short: CVPR
-    conference: IEEE/CVF Conference on Computer Vision and Pattern Recognition <strong>(CVPR)</strong>, 2020.
-    pdf: https://arxiv.org/pdf/2002.10211.pdf
-    code: https://github.com/yaoyao-liu/class-incremental-learning/tree/main/mnemonics-training
-    page: https://class-il.mpi-inf.mpg.de/mnemonics/
-    notes: Oral Presentation
-    image: ./assets/img/teaser_example.webp
+  - title: Polarization-Aware Segmentation for Camouflaged Threat Detection from UAVs
+    authors: <strong>Youssef Korny</strong>, Sunghwan Yoo, Gunho Sohn
+    conference_short: ISPRS
+    conference: The International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences <strong>(ISPRS Archives)</strong>, XLIX-B2-2026, 705–713, 2026. XXV ISPRS Congress, Toronto.
+    pdf: https://isprs-archives.copernicus.org/articles/XLIX-B2-2026/705/2026/isprs-archives-XLIX-B2-2026-705-2026.pdf
+    image: ./assets/img/teasers/xpolnet.jpg
+    others: <a href="https://doi.org/10.5194/isprs-archives-XLIX-B2-2026-705-2026" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener">DOI</a>

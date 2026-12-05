@@ -3,20 +3,32 @@
 // Set this to false before importing a stylesheet to leave out all dark-mode rules.
 $dark-mode: true !default;
 
+// Color scheme: "Royal indigo" (clean white, near-black ink, indigo accent)
+
 // Light mode
-$color-text: #595959;
-$color-heading: #043361;
-$color-strong: #222;
-$color-link: #39c;
-$color-link-hover: #069;
-$color-border: #e5e5e5;
-$color-muted: #444;
+$color-bg: #fdfdfc;
+$color-text: #3f3f46;
+$color-heading: #18181b;
+$color-strong: #09090b;
+$color-link: #3b5bdb;
+$color-link-hover: #2c47b8;
+$color-border: #e7e7e9;
+$color-muted: #52525b;
+$color-code-bg: #f4f4f5;
+$color-badge: #3b5bdb;   // conference badge behind the teaser image
+$color-note: #e8590c;    // e.g. "Oral Presentation" next to a paper
 
 // Dark mode
-$dark-bg: #20212b;
-$dark-text: #dadbdf;
-$dark-strong: #eeeff0;
-$dark-accent: rgb(62, 183, 240);
+$dark-bg: #111113;
+$dark-text: #d4d4d8;
+$dark-heading: #fafafa;
+$dark-strong: #ffffff;
+$dark-accent: #91a7ff;   // links and icons
+$dark-accent-hover: #b4c3ff;
+$dark-border: #27272a;
+$dark-code-bg: #1c1c1f;
+$dark-badge: #4263eb;
+$dark-note: #ffa94d;
 
 // Breakpoints
 $tablet: "print, screen and (max-width: 960px)";

@@ -1,11 +1,11 @@
 @import "minimal-light-variables";
 
 :root {
-  --global-bg-color: #ffffff;
+  --global-bg-color: #{$color-bg};
   --global-code-bg-color: rgba(181, 9, 172, 0.05);
-  --global-text-color: #000000;
+  --global-text-color: #{$color-text};
   --global-text-color-light: #828282;
-  --global-theme-color: #002d72;
+  --global-theme-color: #{$color-badge};
   --global-hover-color: #ffb81c;
   --global-footer-bg-color: #1c1c1c;
   --global-footer-text-color: #e8e8e8;
@@ -15,7 +15,7 @@
   @include dark {
     --global-bg-color: #{$dark-bg};
     --global-text-color: #{$dark-text};
-    --global-theme-color: rgb(36, 150, 203);
+    --global-theme-color: #{$dark-badge};
   }
 }
 
@@ -66,8 +66,8 @@ blockquote {
     }
 
     &.year {
-      color: #e8e8e8;
-      border-top: 1px solid #e8e8e8;
+      color: $color-border;
+      border-top: 1px solid $color-border;
       margin-top: 2rem;
       margin-bottom: 0;
       text-align: right;
@@ -86,6 +86,7 @@ blockquote {
       // Left column: teaser image and conference badge
       .abbr {
         position: relative;
+        flex: 0 0 240px;
         height: 8rem;
         margin-bottom: 0.5rem;
         padding-right: 15px;
@@ -159,24 +160,33 @@ blockquote {
 
       .links {
         a.btn {
-          color: #000000;
-          border: 1px solid #000000;
+          color: $color-text;
+          border: 1px solid $color-text;
           padding: 0.1rem 0.5rem;
           font-size: 12px;
 
           @include dark {
-            color: #ffffff;
-            border-color: #ffffff;
+            color: $dark-text;
+            border-color: $dark-text;
           }
 
           &:hover {
-            color: var(--global-theme-color);
-            border-color: var(--global-theme-color);
+            color: $color-link;
+            border-color: $color-link;
+
+            @include dark {
+              color: $dark-accent;
+              border-color: $dark-accent;
+            }
           }
         }
 
         .notes {
-          color: #e74d3c;
+          color: $color-note;
+
+          @include dark {
+            color: $dark-note;
+          }
         }
       }
 
@@ -215,8 +225,11 @@ blockquote {
       .teaser {
         border-radius: 8px;
         box-shadow: 3px 3px 6px #888;
-        height: 123px;
-        width: 270px;
+        // Scale the whole image down with the column instead of cropping it
+        width: 100%;
+        max-width: 270px;
+        height: auto;
+        aspect-ratio: 270 / 123;
         margin-top: 5px;
         margin-left: 5px;
         margin-bottom: 5px;
